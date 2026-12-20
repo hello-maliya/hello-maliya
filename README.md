@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Maliya 👋
 
-<!--
-**hello-maliya/hello-maliya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Singapore
 
-Here are some ideas to get you started:
+New to GitHub — just getting started and exploring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently
+
+- Learning my way around GitHub
+- Building small things, one step at a time
+
+## ✨ A little more
+
+- 中文 / English
+- Mascot on duty: 小鸡毛 🐶
+
+---
+
+*This page is a work in progress — more to come.*
